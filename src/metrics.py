@@ -27,8 +27,8 @@ def calc_sr_metrics(pred: np.ndarray, target: np.ndarray, scale: int = 4) -> dic
 
     return {"psnr": psnr, "ssim": ssim_val, "rmse": rmse, "sam": sam, "ergas": ergas}
 
-def calc_ndvi_metrics(pred: np.ndarray, target: np.ndarray, red_idx: int = 2, nir_idx: int = 3) -> dict:
-    """Computes NDVI RMSE and R^2 using B4 (Red) and B8 (NIR)."""
+def calc_ndvi_metrics(pred: np.ndarray, target: np.ndarray, red_idx: int = 0, nir_idx: int = 3) -> dict:
+    """Computes NDVI RMSE and R^2 using Band 0 (Red / B4) and Band 3 (NIR / B8)."""
     pred_ndvi = (pred[nir_idx] - pred[red_idx]) / (pred[nir_idx] + pred[red_idx] + 1e-8)
     true_ndvi = (target[nir_idx] - target[red_idx]) / (target[nir_idx] + target[red_idx] + 1e-8)
 

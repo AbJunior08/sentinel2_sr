@@ -2,8 +2,7 @@
 
 A scientifically verifiable 4× Super-Resolution pipeline for 16-bit Sentinel-2 L2A multispectral imagery (**B4 Red, B3 Green, B2 Blue, B8 NIR**), built on an 8.79M-parameter **GeoAtt-RRDBNet** with **Physical Downsampling Consistency Loss**, downstream **NDVI validation**, and **4-way TTA epistemic uncertainty mapping**.
 
-![4-Band Sentinel-2 Visual Proof](assets/visual_proof_spain_crops_0024.png)
-
+![4-Band Sentinel-2 Urban Proof](assets/visual_proof_spain_urban.png)
 ---
 
 ## Key Features

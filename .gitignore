@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+venv/
+.vscode/
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.tif
+*.tiff
+runs/
+data/
+.DS_Store
